@@ -1,0 +1,6 @@
+{
+  "name": "Saji Rasa — Manajemen Restoran",
+  "description": "Aplikasi manajemen restoran terpadu dengan pemesanan meja, manajemen menu, dan papan antrean dapur (kitchen display).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
